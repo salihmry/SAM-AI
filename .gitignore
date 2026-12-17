@@ -183,6 +183,4 @@ cython_debug/
 .venv/
 __pycache__/
 *.pyc
-logs/*
-
 
